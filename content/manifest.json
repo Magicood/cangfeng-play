@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "hash": "b1c8f615",
+  "totalFiles": 118,
+  "totalBytes": 5364287,
+  "totalGzipBytes": 1916456,
+  "totalEntries": 2209,
+  "entriesByKind": {
+    "events": 1755,
+    "systems": 20,
+    "souls": 17,
+    "locations": 0,
+    "items": 175,
+    "sects": 27,
+    "voices": 189,
+    "cast": 14,
+    "arcs": 12
+  },
+  "chunks": [
+    {
+      "id": "arcs",
+      "label": "常驻人物与阶段弧线",
+      "file": "arcs-1d696906.json",
+      "bytes": 119852,
+      "gzipBytes": 47595,
+      "files": 5,
+      "entries": 26,
+      "entriesByKind": {
+        "events": 0,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 14,
+        "arcs": 12
+      }
+    },
+    {
+      "id": "events-act12",
+      "label": "第一二幕主线与日常",
+      "file": "events-act12-46c264e2.json",
+      "bytes": 445423,
+      "gzipBytes": 156714,
+      "files": 11,
+      "entries": 140,
+      "entriesByKind": {
+        "events": 140,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-act35",
+      "label": "第三至五幕主线与日常",
+      "file": "events-act35-eceac9f8.json",
+      "bytes": 593042,
+      "gzipBytes": 210648,
+      "files": 11,
+      "entries": 199,
+      "entriesByKind": {
+        "events": 199,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-world",
+      "label": "法宝·机缘·结局·势力·气运",
+      "file": "events-world-5fcaf301.json",
+      "bytes": 409511,
+      "gzipBytes": 147458,
+      "files": 8,
+      "entries": 132,
+      "entriesByKind": {
+        "events": 132,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-path",
+      "label": "功法·心魔·因果·极品入手·后期·外物·传承·血脉·凡途",
+      "file": "events-path-a6fae545.json",
+      "bytes": 980975,
+      "gzipBytes": 342420,
+      "files": 14,
+      "entries": 294,
+      "entriesByKind": {
+        "events": 294,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-people",
+      "label": "人物·出身·道途专属·开局·情缘",
+      "file": "events-people-2050ac07.json",
+      "bytes": 819040,
+      "gzipBytes": 299195,
+      "files": 16,
+      "entries": 315,
+      "entriesByKind": {
+        "events": 315,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-realm",
+      "label": "秘境·宗务·门派前门与主线·残魂线·修行之姿·俸禄·奇谭",
+      "file": "events-realm-2ff4de19.json",
+      "bytes": 1310900,
+      "gzipBytes": 471513,
+      "files": 21,
+      "entries": 520,
+      "entriesByKind": {
+        "events": 520,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "events-sys",
+      "label": "系统面板·签到·战争",
+      "file": "events-sys-b3c53e25.json",
+      "bytes": 245118,
+      "gzipBytes": 86570,
+      "files": 4,
+      "entries": 74,
+      "entriesByKind": {
+        "events": 74,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "items",
+      "label": "物品真源（含极品）",
+      "file": "items-3a571170.json",
+      "bytes": 47354,
+      "gzipBytes": 17078,
+      "files": 7,
+      "entries": 175,
+      "entriesByKind": {
+        "events": 0,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 175,
+        "sects": 0,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "sects",
+      "label": "门派配置（27 派修饰符层）",
+      "file": "sects-84931b60.json",
+      "bytes": 64464,
+      "gzipBytes": 23720,
+      "files": 10,
+      "entries": 27,
+      "entriesByKind": {
+        "events": 0,
+        "systems": 0,
+        "souls": 0,
+        "locations": 0,
+        "items": 0,
+        "sects": 27,
+        "voices": 0,
+        "cast": 0,
+        "arcs": 0
+      }
+    },
+    {
+      "id": "core",
+      "label": "残魂·金手指定义·声音档",
+      "file": "core-9063c928.json",
+      "bytes": 328608,
+      "gzipBytes": 113545,
+      "files": 11,
+      "entries": 307,
+      "entriesByKind": {
+        "events": 81,
+        "systems": 20,
+        "souls": 17,
+        "locations": 0,
+        "items": 0,
+        "sects": 0,
+        "voices": 189,
+        "cast": 0,
+        "arcs": 0
+      }
+    }
+  ]
+}
